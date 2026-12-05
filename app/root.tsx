@@ -4,10 +4,9 @@ import {
   Outlet,
   Scripts,
   ScrollRestoration,
-} from "@remix-run/react";
-import type { LinksFunction } from "@remix-run/node";
+} from "react-router";
+import type { LinksFunction } from "react-router";
 import { QueryClient, QueryClientProvider } from "@tanstack/react-query";
-import { ManifestLink } from "@remix-pwa/sw";
 
 import "./tailwind.css";
 
@@ -40,7 +39,7 @@ export function Layout({ children }: { children: React.ReactNode }) {
         <meta charSet="utf-8" />
         <meta name="viewport" content="width=device-width, initial-scale=1" />
         <Meta />
-        <ManifestLink />
+        <link rel="manifest" href="/manifest.webmanifest" />
         <Links />
       </head>
       <body>
