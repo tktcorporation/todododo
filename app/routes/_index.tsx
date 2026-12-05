@@ -1,5 +1,5 @@
 import { useState, useEffect } from "react";
-import type { MetaFunction } from "@remix-run/node";
+import type { MetaFunction } from "react-router";
 import TodoContainer from "~/components/TodoContainer";
 import Settings from "~/components/Settings";
 import { loadState, savePosition, saveShowCompleted, saveBackgroundImage, saveLanguage } from "~/lib/storage";
